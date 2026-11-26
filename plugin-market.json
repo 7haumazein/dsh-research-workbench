@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Research Workbench",
+    "zh": "研报知识库"
+  },
+  "plugins": [
+    {
+      "name": "dsh-research-workbench",
+      "title": {
+        "en": "Research Workbench",
+        "zh": "研报知识库"
+      },
+      "description": {
+        "en": "Traceable Obsidian research libraries powered by the DSH DeepSeek host.",
+        "zh": "通过 DSH DeepSeek 宿主生成可溯源的 Obsidian 研报知识库。"
+      },
+      "author": "7haumazein",
+      "homepage": "https://github.com/7haumazein/dsh-research-workbench",
+      "repository": {
+        "url": "https://github.com/7haumazein/dsh-research-workbench"
+      },
+      "versions": [
+        {
+          "version": "0.3.35",
+          "publishTimestamp": 1795702444,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/7haumazein/dsh-research-workbench",
+            "commit": "f5aee49588f7eef784eda4f66cd57f8799bbfdfb"
+          },
+          "engines": {
+            "dsh": "0.2.2-rc.5"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -22,3 +22,13 @@
 ## 隐私与分发
 
 发布包不包含开发者研报、演讲稿、知识库、个人方法、账号凭据或运行日志。研报文本及所选图片会通过 DSH 发给模型提供方。第三方组件和方法资料的许可见 THIRD_PARTY_NOTICES.md。
+
+## DSH 插件索引
+
+在 DSH 自定义插件索引中添加：
+
+`https://raw.githubusercontent.com/7haumazein/dsh-research-workbench/main/plugin-market.json`
+
+这是项目自身发布的索引，不是官方背书。主流社区目录的收录以维护者审核为准。
+
+公开版不内置两套第三方方法原文；可通过个人方法功能添加你有权使用的研究方法。
