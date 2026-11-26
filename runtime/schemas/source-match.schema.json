@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CUFEL-O source match record v1",
+  "type": "object",
+  "required": ["id", "point_id", "status", "fingerprint", "checked_at", "report_value", "report_unit", "report_period"],
+  "properties": {
+    "id": {"type": "string"},
+    "point_id": {"type": "string"},
+    "status": {"enum": ["matched", "precision_limited", "difference", "needs_clarification", "insufficient", "unavailable", "author_estimate", "basis_differs"]},
+    "fingerprint": {"type": "string"},
+    "checked_at": {"type": "string"},
+    "report_value": {"type": "number"},
+    "report_unit": {"type": "string"},
+    "report_period": {"type": "string"},
+    "source_id": {"type": "string"},
+    "chunk_id": {"type": "string"},
+    "quote": {"type": "string"},
+    "calculation": {"type": "object"}
+  }
+}

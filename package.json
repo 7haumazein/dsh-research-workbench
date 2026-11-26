@@ -1,0 +1,60 @@
+{
+  "name": "dsh-research-workbench",
+  "version": "0.3.35",
+  "description": "研报研究工作台：PDF转换、原文导入与知识库",
+  "type": "module",
+  "main": "index.mjs",
+  "files": [
+    "index.mjs",
+    "cordis.patch.yml",
+    "workbench.html",
+    "client.mjs",
+    "model-bridge.mjs",
+    "client.js",
+    "build-client.mjs",
+    "runtime",
+    "README.md",
+    "THIRD_PARTY_NOTICES.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "0.2.2-rc.5"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "0.2.2-rc.5",
+    "react": "^18.2.0",
+    "@deepseek-ai/dsh-llm": "0.2.2-rc.5"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "exports": {
+    "./client": "./client.js",
+    ".": "./index.mjs"
+  },
+  "scripts": {
+    "build": "node build-client.mjs"
+  },
+  "license": "MIT",
+  "author": "7haumazein",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/7haumazein/dsh-research-workbench.git"
+  },
+  "homepage": "https://github.com/7haumazein/dsh-research-workbench",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "research",
+    "obsidian"
+  ]
+}

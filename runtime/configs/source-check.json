@@ -1,0 +1,183 @@
+{
+  "max_points": 96,
+  "max_queries": 12,
+  "max_documents": 12,
+  "max_chunks": 48,
+  "max_model_batches": 20,
+  "batch_size": 8,
+  "workers": 3,
+  "timeout_seconds": 20,
+  "total_seconds": 600,
+  "model_timeout_seconds": 55,
+  "max_bytes": 12000000,
+  "cache_hours": 168,
+  "issuers": [
+    {
+      "name": "TSMC",
+      "aliases": [
+        "TSMC",
+        "Taiwan Semiconductor",
+        "台积电"
+      ],
+      "market": "US",
+      "cik": "0001046179",
+      "hosts": [
+        "investor.tsmc.com",
+        "tsmc.com"
+      ],
+      "roots": [
+        "https://investor.tsmc.com/english/quarterly-results/{year}/q{quarter}"
+      ]
+    },
+    {
+      "name": "SMIC",
+      "aliases": [
+        "SMIC",
+        "Semiconductor Manufacturing International",
+        "中芯国际"
+      ],
+      "market": "US",
+      "hosts": [
+        "smics.com"
+      ],
+      "roots": [
+        "https://www.smics.com/en/site/company_financialSummary"
+      ]
+    },
+    {
+      "name": "Autoliv",
+      "aliases": [
+        "Autoliv",
+        "奥托立夫",
+        "奥托利夫"
+      ],
+      "market": "US",
+      "cik": "0001034670",
+      "hosts": [
+        "autoliv.com"
+      ],
+      "roots": [
+        "https://www.autoliv.com/investors/reports-presentations"
+      ]
+    }
+  ],
+  "markets": {
+    "US": {
+      "hosts": [
+        "sec.gov"
+      ],
+      "query_suffix": "investor relations earnings financial results",
+      "basis": [
+        "GAAP",
+        "non-GAAP",
+        "IFRS"
+      ],
+      "periods": "calendar or fiscal; distinguish quarter and year-to-date"
+    },
+    "CN": {
+      "hosts": [
+        "cninfo.com.cn",
+        "neeq.com.cn",
+        "neeq.cc",
+        "sse.com.cn",
+        "szse.cn",
+        "bse.cn",
+        "stats.gov.cn",
+        "gov.cn",
+        "caam.org.cn",
+        "cpcaauto.com"
+      ],
+      "query_suffix": "年度报告 公告 原文",
+      "basis": [
+        "企业会计准则"
+      ],
+      "periods": "区分单季、累计、合并与母公司"
+    }
+  },
+  "publishers": [
+    {
+      "name": "国家统计局",
+      "aliases": [
+        "国家统计局",
+        "统计局"
+      ],
+      "hosts": [
+        "stats.gov.cn"
+      ],
+      "roots": [
+        "https://www.stats.gov.cn/sj/"
+      ],
+      "source_kind": "government_release",
+      "keywords": [
+        "国内生产总值",
+        "GDP",
+        "CPI",
+        "PPI",
+        "工业增加值",
+        "固定资产投资",
+        "社会消费品零售"
+      ]
+    },
+    {
+      "name": "中国证监会",
+      "aliases": [
+        "证监会",
+        "分拆上市"
+      ],
+      "hosts": [
+        "csrc.gov.cn",
+        "gov.cn"
+      ],
+      "roots": [],
+      "source_kind": "government_release"
+    },
+    {
+      "name": "海关总署",
+      "aliases": [
+        "海关总署",
+        "海关统计"
+      ],
+      "hosts": [
+        "customs.gov.cn"
+      ],
+      "roots": [],
+      "source_kind": "government_release"
+    },
+    {
+      "name": "工业和信息化部",
+      "aliases": [
+        "工信部",
+        "工业和信息化部"
+      ],
+      "hosts": [
+        "miit.gov.cn"
+      ],
+      "roots": [],
+      "source_kind": "government_release"
+    },
+    {
+      "name": "中国汽车流通协会乘用车市场信息联席分会",
+      "aliases": [
+        "乘联会",
+        "乘联分会"
+      ],
+      "hosts": [
+        "cpcaauto.com"
+      ],
+      "roots": [],
+      "source_kind": "industry_release"
+    },
+    {
+      "name": "中国汽车工业协会",
+      "aliases": [
+        "中汽协",
+        "中国汽车工业协会"
+      ],
+      "hosts": [
+        "caam.org.cn"
+      ],
+      "roots": [],
+      "source_kind": "industry_release"
+    }
+  ]
+}

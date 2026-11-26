@@ -1,0 +1,29 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "type":"object", "additionalProperties":false,
+ "required":["figure_type","title","declared_source","axes","legends","limitations","data_points","table","analysis"],
+ "properties":{
+   "figure_type":{"enum":["chart","table","diagram","disclosure","other"]},
+   "title":{"type":"string"},"declared_source":{"type":"string"},
+   "axes":{"$ref":"#/$defs/strings"},"legends":{"$ref":"#/$defs/strings"},"limitations":{"$ref":"#/$defs/strings"},
+   "data_points":{"type":"array","items":{"$ref":"#/$defs/point"}},
+   "table":{"anyOf":[{"type":"null"},{"type":"object","additionalProperties":false,"required":["rows","region"],"properties":{"rows":{"type":"array","minItems":1,"items":{"type":"array","items":{"type":"string"}}},"region":{"$ref":"#/$defs/region"}}}]},
+   "analysis":{"type":"object","additionalProperties":false,"required":["claim","attribution","reasoning","assumptions","counter_evidence","validation_signals","financial_status","evidence_indices","research_method","missing_evidence"],"properties":{
+     "claim":{"type":"string"},"attribution":{"enum":["report_author_view","cufelo_inference"]},"reasoning":{"type":"string"},
+     "assumptions":{"$ref":"#/$defs/strings"},"counter_evidence":{"$ref":"#/$defs/strings"},"validation_signals":{"$ref":"#/$defs/strings"},
+     "financial_status":{"enum":["supported","weakened","conflicted","insufficient"]},"evidence_indices":{"type":"array","uniqueItems":true,"items":{"type":"integer","minimum":0}},
+     "research_method":{"type":"string"},"missing_evidence":{"$ref":"#/$defs/strings"}
+   }}
+ },
+ "$defs":{
+   "strings":{"type":"array","items":{"type":"string"}},
+   "region":{"type":"array","minItems":4,"maxItems":4,"items":{"type":"number","minimum":0,"maximum":1}},
+   "point":{"type":"object","additionalProperties":false,"required":["subject","metric","period","unit","value","content_type","read_method","region","quote","interval","display_decimals","estimate_basis"],"properties":{
+     "subject":{"type":"string","minLength":1},"metric":{"type":"string","minLength":1},"period":{"type":"string","minLength":1},"unit":{"type":"string","minLength":1},
+     "value":{"type":"number"},"content_type":{"enum":["actual","forecast","report_author_estimate","unknown"]},
+     "read_method":{"enum":["explicit_label","table_cell","axis_estimate"]},"region":{"$ref":"#/$defs/region"},"quote":{"type":"string","minLength":1},
+     "interval":{"anyOf":[{"type":"null"},{"type":"array","minItems":2,"maxItems":2,"items":{"type":"number"}}]},
+     "display_decimals":{"type":"integer","minimum":0},"estimate_basis":{"type":"string"}
+   }}
+ }
+}
